@@ -1,0 +1,132 @@
+[
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b001",
+    "word": "ephemeral",
+    "definition": "Lasting for a very short time.",
+    "partOfSpeech": "adjective",
+    "difficulty": 2,
+    "examples": [
+      { "id": "a1", "text": "The ephemeral sunset painted the sky briefly.", "isCorrect": true },
+      { "id": "a2", "text": "Ephemeral rocks endure for millions of years.", "isCorrect": false },
+      { "id": "a3", "text": "The building's ephemeral foundation outlasted centuries.", "isCorrect": false },
+      { "id": "a4", "text": "He brewed an ephemeral stew that simmered all week.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b002",
+    "word": "lucid",
+    "definition": "Expressed clearly; easy to understand.",
+    "partOfSpeech": "adjective",
+    "difficulty": 1,
+    "examples": [
+      { "id": "b1", "text": "Her explanation was lucid and concise.", "isCorrect": true },
+      { "id": "b2", "text": "The lucid fog hid the road completely.", "isCorrect": false },
+      { "id": "b3", "text": "He spoke in lucid riddles that confused everyone.", "isCorrect": false },
+      { "id": "b4", "text": "A lucid wall blocked the sunlight.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b003",
+    "word": "aberration",
+    "definition": "A departure from what is normal, usual, or expected.",
+    "partOfSpeech": "noun",
+    "difficulty": 2,
+    "examples": [
+      { "id": "c1", "text": "His angry outburst was an aberration for him.", "isCorrect": true },
+      { "id": "c2", "text": "The aberration garden bloomed every winter.", "isCorrect": false },
+      { "id": "c3", "text": "She cooked an aberration soup each night.", "isCorrect": false },
+      { "id": "c4", "text": "They paved an aberration road for daily commute.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b004",
+    "word": "prudent",
+    "definition": "Acting with or showing care and thought for the future.",
+    "partOfSpeech": "adjective",
+    "difficulty": 1,
+    "examples": [
+      { "id": "d1", "text": "Saving money for emergencies is prudent.", "isCorrect": true },
+      { "id": "d2", "text": "Prudent children run across highways for fun.", "isCorrect": false },
+      { "id": "d3", "text": "He made a prudent mess of his schedule.", "isCorrect": false },
+      { "id": "d4", "text": "She was prudent to ignore safety rules.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b005",
+    "word": "candid",
+    "definition": "Truthful and straightforward; frank.",
+    "partOfSpeech": "adjective",
+    "difficulty": 1,
+    "examples": [
+      { "id": "e1", "text": "He was candid about his mistakes.", "isCorrect": true },
+      { "id": "e2", "text": "The candid statue whispered secrets.", "isCorrect": false },
+      { "id": "e3", "text": "She wore a candid coat to the meeting.", "isCorrect": false },
+      { "id": "e4", "text": "They planned a candid vacation to Mars.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b006",
+    "word": "alacrity",
+    "definition": "Brisk and cheerful readiness.",
+    "partOfSpeech": "noun",
+    "difficulty": 2,
+    "examples": [
+      { "id": "f1", "text": "She accepted the invitation with alacrity.", "isCorrect": true },
+      { "id": "f2", "text": "He painted the wall with alacrity glue.", "isCorrect": false },
+      { "id": "f3", "text": "Alacrity rained all week over the city.", "isCorrect": false },
+      { "id": "f4", "text": "They cooked alacrity for dinner.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b007",
+    "word": "parsimonious",
+    "definition": "Unwilling to spend money or use resources; stingy.",
+    "partOfSpeech": "adjective",
+    "difficulty": 3,
+    "examples": [
+      { "id": "g1", "text": "His parsimonious habits saved him a fortune.", "isCorrect": true },
+      { "id": "g2", "text": "She parsimonious drove a luxury sports car daily.", "isCorrect": false },
+      { "id": "g3", "text": "The parsimonious feast overflowed with extravagance.", "isCorrect": false },
+      { "id": "g4", "text": "They were parsimonious, tipping excessively.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b008",
+    "word": "ubiquitous",
+    "definition": "Present, appearing, or found everywhere.",
+    "partOfSpeech": "adjective",
+    "difficulty": 2,
+    "examples": [
+      { "id": "h1", "text": "Smartphones are ubiquitous in modern life.", "isCorrect": true },
+      { "id": "h2", "text": "Ubiquitous birds live only on a single island.", "isCorrect": false },
+      { "id": "h3", "text": "The ubiquitous comet appears once a century.", "isCorrect": false },
+      { "id": "h4", "text": "He cooked a ubiquitous stew for two people.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b009",
+    "word": "tenuous",
+    "definition": "Very weak or slight.",
+    "partOfSpeech": "adjective",
+    "difficulty": 2,
+    "examples": [
+      { "id": "i1", "text": "Their evidence for the claim was tenuous.", "isCorrect": true },
+      { "id": "i2", "text": "Tenuous ropes held the bridge securely.", "isCorrect": false },
+      { "id": "i3", "text": "A tenuous meal left everyone full.", "isCorrect": false },
+      { "id": "i4", "text": "The tenuous boulder crushed the car.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "9b48e5d8-77a7-4e1f-9c8d-0a2a72a1b010",
+    "word": "equanimity",
+    "definition": "Mental calmness, composure, and evenness of temper.",
+    "partOfSpeech": "noun",
+    "difficulty": 3,
+    "examples": [
+      { "id": "j1", "text": "She handled the crisis with equanimity.", "isCorrect": true },
+      { "id": "j2", "text": "Equanimity is a noisy street party.", "isCorrect": false },
+      { "id": "j3", "text": "They equanimity their homework after dinner.", "isCorrect": false },
+      { "id": "j4", "text": "His equanimity exploded at the slightest issue.", "isCorrect": false }
+    ]
+  }
+]
