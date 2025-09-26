@@ -48,3 +48,79 @@ final class AppViewModel: ObservableObject {
         return Snapshotter.snapshot(view: card)
     }
 }
+
+    // MARK: - Share Card Generation
+    
+    func generateShareImage(for card: ShareCard) -> UIImage {
+        let shareView = ShareCardImageView(card: card)
+        return Snapshotter.snapshot(view: shareView)
+    }
+}
+
+struct ShareCardImageView: View {
+    let card: ShareCard
+    
+    var body: some View {
+        ZStack {
+            // Background gradient
+            LinearGradient(
+                colors: [Color.black, cardColor.opacity(0.3)],
+                startPoint: .topLeading,
+                endPoint: .bottomTrailing
+            )
+            
+            VStack(spacing: 20) {
+                // WordPulse logo
+                Text("WordPulse")
+                    .font(.system(size: 32, weight: .black, design: .rounded))
+                    .foregroundColor(.white)
+                
+                // Main content
+                VStack(spacing: 12) {
+                    Text(card.title)
+                        .font(.system(size: 28, weight: .heavy))
+                        .foregroundColor(.white)
+                        .multilineTextAlignment(.center)
+                    
+                    Text(card.mainValue)
+                        .font(.system(size: 56, weight: .black, design: .rounded))
+                        .foregroundColor(cardColor)
+                    
+                    if let secondary = card.secondaryValue {
+                        Text(secondary)
+                            .font(.system(size: 18, weight: .semibold))
+                            .foregroundColor(.white.opacity(0.9))
+                    }
+                    
+                    Text(card.subtitle)
+                        .font(.system(size: 16))
+                        .foregroundColor(.white.opacity(0.8))
+                        .multilineTextAlignment(.center)
+                }
+                
+                // Footer
+                HStack {
+                    Text("@\(card.username)")
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundColor(.white)
+                    
+                    Text("•")
+                        .foregroundColor(.white.opacity(0.6))
+                    
+                    Text("Download WordPulse")
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundColor(cardColor)
+                }
+            }
+        }
+        .frame(width: 600, height: 600)
+    }
+    
+    private var cardColor: Color {
+        switch card.type {
+        case .streak: return .orange
+        case .score: return .yellow
+        case .rank: return .blue
+        case .weekly: return .green
+        }
+    }
